@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+*.so
+*.dylib
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Benchmark outputs
+benchmark_results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model cache
+*.gguf
+*.safetensors
+*.bin
